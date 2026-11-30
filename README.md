@@ -15,7 +15,7 @@ A luxury, ultra-chic, responsive modern portfolio website built for **Ehdaa Said
   6. **NeneeJoy** (`neneejoy.baberose.com/en`) — Boutique lifestyle sub-collection
 - **Interactive Project Filtering**: Instant filtering by category (All, Enterprise Electronics, Fashion & Lifestyle).
 - **Interactive Case Study Modal Popups**: In-depth breakdowns of architecture, challenges, solutions, and engineering responsibilities for each project.
-- **Technical Leadership & Bento Highlights**: Dedicated sections for Architecture Ownership, Delivery Standards, and AI-Assisted Vibe Coding.
+- **Technical Leadership & Bento Highlights**: Dedicated sections for Architecture Ownership, Delivery Standards, and AI Development Workflows.
 - **Direct Resume Download**: Integrated link to download `Ehdaa_Said_Senior_Magento_Frontend_CV.pdf`.
 - **Working Interactive Contact Form**: With direct mailto trigger and validation.
 
